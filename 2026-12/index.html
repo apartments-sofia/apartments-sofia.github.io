@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Три апартаменти в Софії: Витоша, Стрелбище, Овча купел</title>
+<meta name="description" content="Аналітика трьох апартаментів у Софії: ціна до ринку, прогноз оренди, дохідність. Ціни перевірено 17.12.2026.">
+<meta property="og:title" content="Три апартаменти в Софії: Витоша, Стрелбище, Овча купел">
+<meta property="og:description" content="Ціна до ринку, прогноз оренди, дохідність. Ціни перевірено 17.12.2026.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #FAFAF7; --panel: #FFFFFF; --fg: #1D2228; --muted: #5C636D; --line: #E2E2DC; --line-2: #ECECE6;
+  --ok: #1E7A46; --ok-bg: #EAF4EE; --warn: #8A5200; --warn-bg: #FBF1E2; --bad: #B42318;
+  --accent: #2563A8; --accent-bg: #EAF1F9;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --r: 8px;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--fg); }
+body { font-family: var(--sans); font-size: 15px; line-height: 1.55; -webkit-text-size-adjust: 100%; }
+a { color: var(--accent); text-underline-offset: 2px; }
+.wrap { display: grid; gap: 48px; padding-block: 28px 56px; padding-inline: max(16px, calc((100% - 1120px) / 2)); }
+@media (min-width: 720px) { .wrap { padding-inline: max(32px, calc((100% - 1120px) / 2)); } }
+h1, h2 { font-family: var(--serif); font-weight: 400; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 4.4vw, 2.75rem); line-height: 1.1; }
+h2 { font-size: 1.65rem; line-height: 1.2; }
+h3 { font-size: 1.06rem; font-weight: 600; margin: 0; }
+p { margin: 0; max-width: 72ch; }
+ul { margin: 0; padding-left: 1.15em; display: grid; gap: 4px; }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 12.5px; color: var(--muted); }
+.muted { color: var(--muted); font-size: 13px; }
+.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+section { display: grid; gap: 18px; scroll-margin-top: 16px; }
+section > header { display: grid; gap: 6px; }
+
+/* Шапка */
+.head { display: grid; gap: 14px; }
+.lede { font-size: 1.08rem; line-height: 1.55; max-width: 68ch; }
+.order { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin-top: 6px; }
+.order a { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: start; text-decoration: none; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; }
+.order a:hover { border-color: #C9CBC4; }
+.order .rank { grid-row: span 2; font-family: var(--serif); font-size: 2rem; line-height: 1; color: var(--accent); }
+.order b { font-weight: 600; }
+.order span { font-size: 13px; color: var(--muted); }
+
+/* KPI */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+.kpi .v { font-family: var(--serif); font-size: 1.6rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.kpi .l { font-size: 13px; color: var(--muted); line-height: 1.4; }
+
+/* Таблиця порівняння */
+.tw { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); }
+.tw:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 860px; font-size: 14px; }
+caption { text-align: left; padding: 12px 14px 0; font-size: 13px; color: var(--muted); }
+th, td { padding: 10px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line-2); }
+thead th { font-size: 12.5px; font-weight: 600; color: var(--muted); background: #F6F6F2; white-space: normal; vertical-align: bottom; }
+tbody tr:last-child > * { border-bottom: 0; }
+tbody th { position: sticky; inset-inline-start: 0; background: var(--panel); font-weight: 600; min-width: 150px; box-shadow: 1px 0 0 var(--line-2); }
+thead th:first-child { position: sticky; inset-inline-start: 0; z-index: 1; box-shadow: 1px 0 0 var(--line-2); }
+@media (max-width: 640px) { tbody th { min-width: 118px; } th, td { padding-inline: 10px; } }
+thead th { white-space: nowrap; }
+td .muted { display: block; font-size: .85em; margin-top: 2px; white-space: nowrap; }
+@media (min-width: 900px) { tbody th { white-space: nowrap; } }
+thead th.c, tbody td.c { text-align: center; }
+td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+thead th.n { text-align: right; }
+tr.sep > * { background: #F6F6F2; color: var(--muted); font-size: 12.5px; font-weight: 600; padding-block: 7px; }
+tr.ref > th, tr.ref > td { color: var(--muted); }
+.tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
+.t-ok { background: var(--ok-bg); color: var(--ok); }
+.t-mid { background: #EFEFEA; color: #474D55; }
+.t-low { background: var(--warn-bg); color: var(--warn); }
+
+/* Картки об'єктів */
+.obj { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; display: grid; }
+@media (min-width: 900px) { .obj { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.media { display: grid; align-content: start; align-self: start; }
+@media (min-width: 900px) { .media { position: sticky; top: 0; } }
+.gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; align-content: start; }
+.media .links { padding: 12px 16px 14px; border-bottom: 1px solid var(--line-2); }
+@media (min-width: 900px) { .media .links { border-bottom: 0; } }
+.gal img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; min-width: 0; }
+.gal img:first-child { grid-column: 1 / -1; }
+.body { padding: 20px 22px 22px; display: grid; gap: 16px; align-content: start; }
+.ttl { display: grid; gap: 4px; }
+.ttl .pr { font-size: 12.5px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+.ttl h3 { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; line-height: 1.2; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px 14px; padding: 12px 0; border-block: 1px solid var(--line-2); }
+.facts div { display: grid; gap: 1px; align-content: start; }
+.facts b { font-family: var(--serif); font-weight: 400; font-size: 1.2rem; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.facts span { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+.two { display: grid; gap: 16px; }
+@media (min-width: 640px) { .two { grid-template-columns: 1fr 1fr; } }
+.blk { display: grid; gap: 6px; align-content: start; }
+.blk h4 { margin: 0; font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; }
+.blk li { font-size: 14px; }
+.plus li, .info li, .minus li { list-style: none; position: relative; }
+.plus li::before, .info li::before, .minus li::before { position: absolute; left: -1.05em; width: 1em; font-weight: 700; }
+.plus li::before { content: "+"; color: var(--ok); }
+.info li::before { content: "•"; color: var(--muted); font-weight: 400; }
+.minus li::before { content: "–"; color: var(--bad); }
+.ask { background: var(--warn-bg); border-radius: 6px; padding: 12px 14px; display: grid; gap: 6px; }
+.ask h4 { color: var(--warn); }
+.cap { padding: 10px 16px 0; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; }
+.verdict { font-size: 14.5px; border-left: 3px solid var(--accent); padding-left: 12px; }
+
+/* Додатково */
+.dz-grid { display: grid; gap: 14px; }
+@media (min-width: 760px) { .dz-grid { grid-template-columns: 1fr 1fr; } }
+.dz { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; display: grid; gap: 10px; align-content: start; }
+.dz .top { display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: start; }
+.dz img { width: 112px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; display: block; }
+.note { background: var(--accent-bg); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 6px; }
+
+/* Ринок, методика */
+.cols { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.box { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; display: grid; gap: 8px; align-content: start; }
+.box li { font-size: 14px; }
+.foot { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13px; color: var(--muted); display: grid; gap: 6px; }
+
+/* Купівля */
+.buy { display: grid; gap: 16px; align-items: start; }
+@media (min-width: 900px) { .buy { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px; } }
+.steps { list-style: none; counter-reset: st; margin: 0; padding: 0; display: grid; gap: 0; }
+.steps > li { counter-increment: st; position: relative; padding: 0 0 18px 44px; display: grid; gap: 4px; }
+.steps > li::before { content: counter(st); position: absolute; left: 0; top: -2px; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-bg); color: var(--accent); font-family: var(--serif); font-size: 1.05rem; display: grid; place-items: center; }
+.steps > li::after { content: ""; position: absolute; left: 14.5px; top: 32px; bottom: 4px; width: 1px; background: var(--line); }
+.steps > li:last-child::after { display: none; }
+.steps h3 { font-size: 1rem; }
+.steps p, .steps li li { font-size: 14.5px; }
+.steps ul { margin-top: 2px; }
+.steps .warn { background: var(--warn-bg); border-radius: 6px; padding: 8px 12px; margin-top: 4px; }
+.costs { display: grid; gap: 14px; }
+.ct { min-width: 0; width: 100%; font-size: 14px; }
+.ct th, .ct td { padding: 7px 0; border-bottom: 1px solid var(--line-2); position: static; box-shadow: none; background: none; font-weight: 400; min-width: 0; }
+.ct th { white-space: normal; text-align: left; }
+.ct td { text-align: right; padding-left: 12px; white-space: nowrap; }
+.cl { padding-left: 1.1em; gap: 8px; margin: 2px 0 0; }
+.cl li { font-size: 14px; line-height: 1.5; }
+.ctot { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 10px; margin-top: 4px; font-size: 14px; max-width: none; }
+.ct tr.tot th, .ct tr.tot td { font-weight: 600; border-bottom: 0; }
+
+@media print {
+  @page { size: A4; margin: 11mm 10mm; }
+  html, body { background: #fff; }
+  body { font-size: 9pt; line-height: 1.45; }
+  .wrap { display: block; padding: 0; }
+  .wrap > * + * { margin-top: 16pt; }
+  section { display: block; }
+  section > header { margin-bottom: 8pt; }
+  section > * + * { margin-top: 8pt; }
+  h1 { font-size: 22pt; }
+  h2 { font-size: 15pt; break-after: avoid; }
+  .lede { font-size: 10.5pt; }
+  .order { grid-template-columns: repeat(3, 1fr); gap: 6pt; }
+  .order a { padding: 8pt; }
+  .order .rank { font-size: 18pt; }
+  .obj { grid-template-columns: 27% 1fr; break-inside: avoid; }
+  .obj + .obj { margin-top: 10pt; }
+  .media { position: static; }
+  .body { padding: 10pt 12pt; gap: 8pt; }
+  .ttl h3 { font-size: 13pt; }
+  .facts { padding: 6pt 0; gap: 6pt; grid-template-columns: repeat(4, 1fr); }
+  .facts span { font-size: 7.8pt; }
+  .facts b { font-size: 11pt; }
+  .two { grid-template-columns: 2fr 3fr; gap: 10pt; }
+  .verdict { font-size: 9pt; }
+  .cap { font-size: 7.8pt; padding: 6pt 8pt 0; }
+  .blk ul { gap: 2pt; }
+  .blk li, .box li { font-size: 8.5pt; }
+  .media .links { padding: 6pt 8pt; font-size: 8.5pt; }
+  .dz-grid { grid-template-columns: 1fr 1fr; gap: 8pt; }
+  .dz, .box, .note, .kpi { break-inside: avoid; }
+  .note { margin-top: 8pt; }
+  section[aria-labelledby="h-buy"] { break-before: page; }
+  .buy { grid-template-columns: 7fr 5fr; gap: 14pt; }
+  .steps > li { padding-bottom: 10pt; break-inside: avoid; }
+  .steps p, .steps li li { font-size: 8.5pt; }
+  .steps h3 { font-size: 9.5pt; }
+  .ct { font-size: 8.5pt; }
+  .costs .muted { font-size: 7.8pt; }
+  .cl li, .ctot { font-size: 8.5pt; }
+  
+  .foot { font-size: 7pt; gap: 2pt; padding-top: 6pt; }
+  .wrap > .foot { margin-top: 10pt; }
+  .box { padding: 8pt 10pt; gap: 4pt; }
+  .box li { font-size: 7.8pt; }
+  .box ul { gap: 2pt; }
+  caption { padding-top: 6pt; }
+  .cols { grid-template-columns: repeat(2, 1fr); gap: 8pt; }
+  .tw { overflow: visible; break-inside: avoid; }
+  table { min-width: 0; font-size: 7.6pt; }
+  th, td { padding: 4pt 5pt; }
+  caption { font-size: 7.6pt; }
+  thead th { font-size: 7pt; line-height: 1.3; }
+  tbody th { white-space: nowrap; }
+  tr.sep > * { font-size: 7.6pt; padding-block: 4pt; }
+  tbody th, thead th:first-child { position: static; min-width: 0; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="head">
+    <p class="eyebrow">Софія · аналітика за оголошеннями · 17.12.2026</p>
+    <h1>Три апартаменти в Софії: Витоша, Стрелбище, Овча купел</h1>
+    <p class="lede">За ціною й дохідністю трохи попереду Овча купел: 230 000 € і 2,0–2,8% чистих на рік проти 1,7–2,6% в інших. Діапазони перетинаються, тож різниця невелика. Її ризики — перепродаж (80% двокімнатних квартир у продажу в районі ще будуються) і невідома адреса. Витоша — готова мебльована квартира в закритому комплексі, ціна за м² на ~9% вища за медіану району. Стрелбище оцінювати рано: фото оброблені, адреси немає, дані про оренду розходяться. Квартири ще не оглядали; ціни перевірено 17.12.2026.</p>
+    <nav class="order" aria-label="Об’єкти">
+      <a href="#o1"><span class="rank">1</span><b>Витоша</b><span>67 м² · 260 000 €</span></a>
+      <a href="#o2"><span class="rank">2</span><b>Стрелбище</b><span>71 м² · 249 800 € + меблі</span></a>
+      <a href="#o3"><span class="rank">3</span><b>Овча купел</b><span>71 м² · 230 000 €</span></a>
+    </nav>
+  </header>
+
+  <section aria-labelledby="h-obj">
+    <header><h2 id="h-obj">Об’єкти</h2></header>
+
+    <article class="obj" id="o1">
+      <div class="media">
+        <div class="gal">
+          <img src="img/1-0.jpg" alt="Витоша, Vita Verde — фото з оголошення" width="1400" height="1050" fetchpriority="high">
+          <img src="img/1-1.jpg" alt="" width="900" height="675" loading="lazy">
+          <img src="img/1-2.jpg" alt="" width="900" height="675" loading="lazy">
+          <img src="img/1-3.jpg" alt="" width="900" height="675" loading="lazy">
+        </div>
+        <div class="links"><a href="https://www.imot.bg/obiava-1b179624063328429-prodava-dvustaen-apartament-grad-sofiya-vitosha-ul-georgi-raychev">Оголошення</a><a href="https://www.google.com/maps?q=42.64571,23.32936">Комплекс на карті</a></div>
+      </div>
+      <div class="body">
+        <div class="ttl"><h3>1. Витоша, комплекс Vita Verde</h3><p class="muted">67 м², 1 спальня, 4-й (останній) поверх, будинок 2020 року, меблі й техніка, газове опалення і 2 кондиціонери</p></div>
+        <div class="facts">
+          <div><b>260 000 €</b><span>3 881 €/м²</span></div>
+          <div><b>+9%</b><span>до медіани району (3 563 €/м², 20 оголошень)</span></div>
+          <div><b>650–710 €</b><span>прогноз оренди</span></div>
+          <div><b>1,7–2,4%</b><span>чиста дохідність</span></div>
+        </div>
+        <p class="verdict">Готова мебльована квартира в закритому комплексі з відомою адресою. Ціна за м² трохи вища за медіану району, а на цій самій вулиці за оренду просять 650 € — нижню межу прогнозу, тож дохідність трохи нижча, ніж у двох інших.</p>
+        <div class="two">
+          <div class="blk"><h4>З оголошення</h4><ul>
+            <li>Продає власник; ту саму квартиру за ту саму ціну з 14.12 пропонує й агентство <a href="https://www.imot.bg/obiava-1b179725315732981-prodava-dvustaen-apartament-grad-sofiya-vitosha">«Ирида»</a></li>
+            <li>67 м² загальної площі; за оголошенням «Ириди» — 59 м² без частки спільних зон, вікна на південний захід</li>
+            <li>ПДВ не нараховується</li>
+            <li>Закритий комплекс з охороною та контролем доступу, ліфт</li>
+            <li>Окремо продається гараж 22,8 м² біля входу — 70 000 €</li>
+          </ul></div>
+          <div class="blk"><h4>Наші дані</h4><ul>
+            <li>На вул. «Георги Райчев» пропонують в оренду дві квартири з 1 спальнею: <a href="https://www.imot.bg/obiava-2c163125367676122-dava-pod-naem-dvustaen-apartament-grad-sofiya-vitosha">62 м² з власним садом</a> і <a href="https://www.homes.bg/offer/apartament-pod-naem/dvustaen-70m2-sofiya-kv.-vitosha/ar1180184">70 м²</a> — обидві за 650 €.</li>
+            <li>60% двокімнатних квартир у продажу в районі — у будинках, що будуються.</li>
+            <li>Конкуренція під час перепродажу: 72 оголошення про продаж готових двокімнатних квартир у межах ±15% від ціни об’єкта — найбільше з трьох.</li>
+            <li>Середня ставка оренди в районі за рік знизилась на 7,4% (alo.bg, квартири всіх розмірів).</li>
+            <li>Опубліковано 02.12.2026, ціну не змінювали.</li>
+            <li>Найближча станція метро «Витоша» — 2,7 км пішки (~38 хв); центр — 8,1 км (~12 хв автомобілем без заторів), аеропорт — 11,8 км (~18 хв).</li>
+          </ul></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="obj" id="o2">
+      <div class="media">
+        <div class="gal">
+          <img src="img/2-0.jpg" alt="Стрелбище — оброблене фото з оголошення" width="933" height="1400" loading="lazy">
+          <img src="img/2-1.jpg" alt="" width="600" height="900" loading="lazy">
+          <img src="img/2-2.jpg" alt="" width="600" height="900" loading="lazy">
+          <img src="img/2-3.jpg" alt="" width="657" height="657" loading="lazy">
+        </div>
+        <p class="muted cap">Для порівняння: велике фото — з цього оголошення, перше мале — той самий кадр з іншого оголошення цього агентства, з іншою підлогою й шторами.</p>
+        <div class="links"><a href="https://www.imot.bg/obiava-1b165460538299520-prodava-dvustaen-apartament-grad-sofiya-strelbishte">Оголошення</a></div>
+      </div>
+      <div class="body">
+        <div class="ttl"><h3>2. Стрелбище</h3><p class="muted">71 м², 1 спальня, 6-й поверх із 8, будинок 2024 року, центральне опалення (ТЕЦ), оздоблення «під ключ»; на фото — без меблів</p></div>
+        <div class="facts">
+          <div><b>249 800 €</b><span>3 518 €/м²; з меблями ~261 000 €</span></div>
+          <div><b>~11 000 €</b><span>кухня й меблі (оцінка)</span></div>
+          <div><b>670–750 €</b><span>прогноз оренди (дані розходяться)</span></div>
+          <div><b>1,8–2,6%</b><span>чиста дохідність (з урахуванням меблів)</span></div>
+        </div>
+        <p class="verdict">Район із найменшою серед трьох часткою будинків, що будуються. Але фото не показують реального стану квартири, адреси немає, а за ту саму ціну в цьому ж розділі imot.bg продається схожа квартира з кухнею. Рішення — лише після огляду.</p>
+        <div class="two">
+          <div class="blk"><h4>З оголошення</h4><ul>
+            <li>У характеристиках вказано «Обзаведен» (мебльований), але на фото кімнати порожні, кухні не видно</li>
+            <li>ПДВ уже в ціні</li>
+            <li>Вікна на південь, ліфт, відеоспостереження, контроль доступу; можна купити гараж (ціну не вказано)</li>
+            <li>Адресу й назву комплексу не вказано</li>
+            <li>Позначка «предлага се само на частни лица» — пропонується лише приватним особам</li>
+          </ul></div>
+          <div class="blk"><h4>Наші дані</h4><ul>
+            <li>Той самий кадр кімнати з іншою підлогою й шторами стоїть в <a href="https://www.imot.bg/obiava-1b143383983077157-prodava-dvustaen-apartament-grad-sofiya-strelbishte">іншому оголошенні цього агентства</a> (71 м², 5-й поверх із 7, 259 700 €): фото оброблені.</li>
+            <li>Прогноз оренди менш надійний, ніж для двох інших: медіана схожих квартир у Стрелбище й Гоце Делчев — 550 € на homes.bg і ~800 € на imot.bg. Верхня межа 750 € — медіана п’яти квартир у новобудовах (625–820 €).</li>
+            <li>Середня ставка оренди в районі за рік знизилась на 10,0% (alo.bg, квартири всіх розмірів).</li>
+            <li>Найбільш схожа квартира в продажу: <a href="https://www.imot.bg/obiava-1b179750434185197-prodava-dvustaen-apartament-grad-sofiya-strelbishte-ul-boyanski-vodopad">69 м², 6-й поверх із 8</a>, будинок 2026 року, з установленою кухнею — 249 900 € (3 622 €/м²); в описі район — Гоце Делчев.</li>
+            <li>У сусідньому Гоце Делчев: <a href="https://www.imot.bg/obiava-1b174342867776738-prodava-dvustaen-apartament-grad-sofiya-gotse-delchev-ul-bademova-gora">69 м² з оздобленням, без меблів</a> — 210 000 €; <a href="https://www.imot.bg/obiava-1b177496154927821-prodava-dvustaen-apartament-grad-sofiya-gotse-delchev">71 м² з меблями</a> — 305 000 €.</li>
+            <li>34% двокімнатних квартир у продажу в районі — у будинках, що будуються. Конкуренція під час перепродажу: 29 оголошень про продаж готових квартир у межах ±15% від ціни об’єкта.</li>
+            <li>Скільки квартира в продажу, невідомо: оголошення створено в червні 2022 року, а будинок введено в експлуатацію у 2024 році.</li>
+          </ul></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="obj" id="o3">
+      <div class="media">
+        <div class="gal">
+          <img src="img/3-0.jpg" alt="Овча купел — фото з оголошення" width="1400" height="1050" loading="lazy">
+          <img src="img/3-1.jpg" alt="" width="900" height="675" loading="lazy">
+          <img src="img/3-2.jpg" alt="" width="900" height="678" loading="lazy">
+          <img src="img/3-3.jpg" alt="" width="675" height="900" loading="lazy">
+        </div>
+        <div class="links"><a href="https://www.imot.bg/obiava-1b179699929573818-prodava-dvustaen-apartament-grad-sofiya-ovcha-kupel">Оголошення</a></div>
+      </div>
+      <div class="body">
+        <div class="ttl"><h3>3. Овча купел</h3><p class="muted">71 м², 1 спальня, 2-й поверх із 5, будинок забудовника «Тобо Груп» 2024 року, меблі й техніка, кондиціонер</p></div>
+        <div class="facts">
+          <div><b>230 000 €</b><span>3 239 €/м² — найнижча з трьох</span></div>
+          <div><b>−5%</b><span>до медіани району (3 393 €/м², 7 оголошень)</span></div>
+          <div><b>690–730 €</b><span>прогноз оренди</span></div>
+          <div><b>2,0–2,8%</b><span>чиста дохідність</span></div>
+        </div>
+        <p class="verdict">Найнижча ціна й трохи вища дохідність, ніж у двох інших. Головний ризик — перепродаж: 80% двокімнатних квартир у продажу в районі — у будинках, що будуються. Адреси немає.</p>
+        <div class="two">
+          <div class="blk"><h4>З оголошення</h4><ul>
+            <li>Готова до заселення, з меблями; на фото — меблі, техніка й кондиціонер</li>
+            <li>ПДВ не нараховується</li>
+            <li>Газу й центрального опалення (ТЕЦ) немає; тип опалення не вказано</li>
+            <li>Поруч станція метро, автобусні зупинки й магазини; адресу не вказано</li>
+            <li>Паркомісце — від 30 000 €</li>
+          </ul></div>
+          <div class="blk"><h4>Наші дані</h4><ul>
+            <li>Ціна — у межах похибки від медіани: база невелика, 7 оголошень у трьох частинах району (Овча купел, Овча купел 1 і 2).</li>
+            <li>У міру здачі нових будинків продавців у районі стане більше.</li>
+            <li>Прогноз оренди — для новобудов: медіана всіх мебльованих квартир з 1 спальнею в районі нижча, 550–610 €.</li>
+            <li>Конкуренція під час перепродажу: 38 оголошень про продаж готових двокімнатних квартир у межах ±15% від ціни об’єкта.</li>
+            <li>Опубліковано 11.12.2026, ціну не змінювали.</li>
+            <li>Агентство розмістило цю квартиру тричі — в Овча купел, Овча купел 1 і Овча купел 2, тож мікрорайон теж невідомий. Відстань до метро не рахуємо.</li>
+          </ul></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="h-cmp">
+    <header>
+      <h2 id="h-cmp">Порівняння</h2>
+      <p class="muted">Ціни й ринкові дані — на 17.12.2026. «Медіана району» — медіанна ціна за м² нових (2018+) готових мебльованих двокімнатних квартир району площею ±20% від об’єкта на imot.bg. У дужках — кількість оголошень у базі. Відхилення до ±10% — у межах похибки бази.</p>
+    </header>
+    <div class="tw" tabindex="0" role="region" aria-labelledby="cap-cmp">
+      <table>
+        <caption id="cap-cmp">Три об’єкти; ціни — з оголошень</caption>
+        <thead>
+          <tr>
+            <th scope="col">Об’єкт</th>
+            <th scope="col" class="n">Ціна,<br>€</th>
+            <th scope="col" class="n">Ціна<br>за м², €</th>
+            <th scope="col">До медіани<br>району</th>
+            <th scope="col" class="n">Оренда,<br>€/міс.</th>
+            <th scope="col" class="n">Валова<br>дохідн., %</th>
+            <th scope="col" class="n">Чиста<br>дохідн., %</th>
+            <th scope="col" class="n">Метро<br>пішки</th>
+            <th scope="col" class="c">У продажу,<br>днів</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1. Витоша</th>
+            <td class="n">260 000</td><td class="n">3 881</td>
+            <td>+9% (база 20)</td>
+            <td class="n">650–710</td><td class="n">3,0–3,3</td><td class="n">1,7–2,4</td>
+            <td class="n">2,7 км</td><td class="c">15</td>
+          </tr>
+          <tr>
+            <th scope="row">2. Стрелбище</th>
+            <td class="n">249 800<br><span class="muted">+ ~11 000 меблі</span></td><td class="n">3 518</td>
+            <td>не рахуємо: замало аналогів</td>
+            <td class="n">670–750</td><td class="n">3,1–3,5</td><td class="n">1,8–2,6</td>
+            <td class="n">адреси немає</td><td class="c">невідомо</td>
+          </tr>
+          <tr>
+            <th scope="row">3. Овча купел</th>
+            <td class="n">230 000</td><td class="n">3 239</td>
+            <td>−5% (база 7)</td>
+            <td class="n">690–730</td><td class="n">3,6–3,8</td><td class="n">2,0–2,8</td>
+            <td class="n">адреси немає</td><td class="c">6</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">Чиста дохідність — діапазон, у який потрапляють 90% сценаріїв стрес-тесту (див. «Розрахунок дохідності»). Метро — пішохідний маршрут за OpenStreetMap. Номери об’єктів — не пріоритет. Для Стрелбище валова й чиста дохідність пораховані з урахуванням меблів (~11 000 €).</p>
+  </section>
+
+  <section aria-labelledby="h-mkt">
+    <header><h2 id="h-mkt">Ринок і що закладено в розрахунок</h2></header>
+    <div class="cols">
+      <div class="box">
+        <h3>Ринок Софії</h3>
+        <ul>
+          <li>Ціни на житло в Болгарії (індекс Національного статистичного інституту за угодами), II кв. 2026: +15,5% за рік; у Софії — +2,4% за квартал.</li>
+          <li>Угод з нерухомістю (усіх типів) у Софії в III кв. 2026 — 7 282, на 21% менше, ніж роком раніше. Ціни ростуть, а угод стає менше.</li>
+          <li>Оренда мебльованих квартир з 1 спальнею в Софії: медіана 600 € на місяць (homes.bg, 17.12.2026). За рік середня ставка для двокімнатних зросла на 3,3%, для квартир усіх розмірів — знизилась на 0,6% (alo.bg).</li>
+          <li>З 1 січня 2026 року Болгарія перейшла на євро.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Розрахунок дохідності</h3>
+        <ul>
+          <li>Прогноз оренди — для довгострокової оренди з меблями, за оголошеннями про оренду квартир у новобудовах і квартир із позначкою «люкс» площею ±20% від об’єкта (homes.bg та imot.bg). Нижня межа — медіана, верхня — середина між медіаною та верхньою чвертю. Для Стрелбище враховано й сусідній Гоце Делчев; верхня межа — медіана п’яти квартир у новобудовах.</li>
+          <li>Валова дохідність — річна оренда, поділена на ціну (для Стрелбище — на ціну з меблями).</li>
+          <li>Чиста дохідність ураховує податок на оренду 9% і витрати на купівлю 7,8% ціни (див. «Алгоритм придбання та переоформлення нерухомості»). У сценаріях стрес-тесту змінюються: торг 0–10%, ставка в договорі на 0–10% нижча за ціни оголошень, простій 0,5–2 місяці на рік, внески й утримання 300–900 € на рік, керування квартирою 0 або 10% оренди, вартість меблів для Стрелбище від −30% до +40%. Якщо купувати без торгу, дохідність буде трохи нижчою.</li>
+          <li>Подобову оренду не прогнозували.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-buy" id="buy">
+    <header>
+      <h2 id="h-buy">Алгоритм придбання та переоформлення нерухомості</h2>
+    </header>
+    <div class="buy">
+      <ol class="steps">
+        <li><h3>Укладення договору про співпрацю</h3><p>Підписання договору між покупцем і агентством нерухомості («Явлена»).</p></li>
+        <li><h3>Вибір об’єкта</h3><p>Визначення конкретного апартаменту для початку переговорів із власником.</p></li>
+        <li><h3>Внесення депозиту (Стоп-капаро)</h3><p>Підписання договору про депозит і внесення 2 000–3 000 € в агентство, що представляє об’єкт, для зняття апартаменту з продажу на час переговорів.</p></li>
+        <li><h3>Узгодження ціни</h3><p>Фіксація цінової пропозиції покупця та ведення переговорів із продавцем через офіційну електронну пошту агентства.</p>
+          <ul><li>У разі досягнення домовленості угода переходить на наступний етап.</li><li>У разі недосягнення домовленості депозит повертається покупцеві.</li></ul>
+          <p class="warn"><b>Важлива умова:</b> якщо продавець приймає офіційно запропоновану покупцем ціну, але покупець згодом відмовляється від угоди на цих умовах, депозит не повертається (регулюється умовами договору про депозит).</p></li>
+        <li><h3>Юридична перевірка (Due Diligence)</h3><p>Запит правовстановлювальних та інших необхідних документів у власника та проведення агентством перевірки юридичної чистоти об’єкта.</p></li>
+        <li><h3>Попередній договір і взаєморозрахунки</h3>
+          <ul><li>Підписання Попереднього договору купівлі-продажу (цей етап може бути пропущено за готовності сторін одразу перейти до нотаріальної угоди).</li><li>Перерахування покупцем авансу в розмірі 10% від вартості об’єкта на банківський рахунок продавця.</li><li>Повернення агентством раніше внесеного депозиту (Стоп-капаро).</li><li>Оплата покупцем комісії агентства (3,6% від вартості об’єкта).</li><li>Узгодження дати та місця проведення нотаріальної угоди.</li></ul></li>
+        <li><h3>Основний договір і перехід права власності</h3><p>Підписання основного нотаріального акта, повна оплата вартості об’єкта, реєстрація переходу права власності на покупця та підписання акта приймання-передачі майна.</p></li>
+      </ol>
+      <div class="costs">
+        <div class="box">
+          <h3>Структура витрат покупця за угодою</h3>
+          <ul class="cl">
+            <li><b>Вартість об’єкта</b> — згідно з домовленістю сторін.</li>
+            <li><b>Комісія агентства («Явлена»)</b> — 3,6% від вартості об’єкта (безготівковий банківський переказ).</li>
+            <li><b>Нотаріальні збори</b> — 1,0% + 0,2% збір за реєстрацію угоди (сплачується в нотаріуса в день підписання основного договору).</li>
+            <li><b>Державне мито (місцевий податок на придбання)</b> — 3,0% від вартості об’єкта (сплачується в нотаріуса в день угоди).</li>
+          </ul>
+          <p class="ctot"><span>Разом понад вартість об’єкта</span><b>7,8%</b></p>
+        </div>
+        <div class="box">
+          <h3>Разом із витратами</h3>
+          <table class="ct">
+            <tbody>
+              <tr><th scope="row">1. Витоша</th><td class="n">~280 300 €</td></tr>
+              <tr><th scope="row">2. Стрелбище (з меблями ~11 000 €)</th><td class="n">~280 300 €</td></tr>
+              <tr><th scope="row">3. Овча купел</th><td class="n">~247 900 €</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Розрахунок: ціна оголошення + 7,8%. Комісія 3,6% — умови «Явлени». Витошу продає власник, Стрелбище й Овча купел — інші агентства; їхні умови в оголошеннях не вказані, тож комісія може відрізнятися.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>Джерела: оголошення imot.bg, homes.bg і середні ставки alo.bg — 17.12.2026; маршрути — OpenStreetMap (OSRM); Національний статистичний інститут і Агенція з реєстрації Болгарії. Розрахунки — оцінка, не інвестиційна порада.</p>
+  </footer>
+</main>
+</body>
+</html>
