@@ -33,7 +33,7 @@ h1, h2 { font-family: var(--serif); font-weight: 400; margin: 0; text-wrap: bala
 h1 { font-size: clamp(1.9rem, 4.4vw, 2.75rem); line-height: 1.1; }
 h2 { font-size: 1.65rem; line-height: 1.2; }
 h3 { font-size: 1.06rem; font-weight: 600; margin: 0; }
-p { margin: 0; max-width: 72ch; }
+p { margin: 0; }
 ul { margin: 0; padding-left: 1.15em; display: grid; gap: 4px; }
 .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 12.5px; color: var(--muted); }
 .muted { color: var(--muted); font-size: 13px; }
@@ -43,7 +43,7 @@ section > header { display: grid; gap: 6px; }
 
 /* Шапка */
 .head { display: grid; gap: 14px; }
-.lede { font-size: 1.08rem; line-height: 1.55; max-width: 68ch; }
+.lede { font-size: 1.08rem; line-height: 1.55; }
 .order { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin-top: 6px; }
 .order a { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: start; text-decoration: none; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; }
 .order a:hover { border-color: #C9CBC4; }
@@ -71,9 +71,9 @@ thead th:first-child { position: sticky; inset-inline-start: 0; z-index: 1; box-
 thead th { white-space: nowrap; }
 td .muted { display: block; font-size: .85em; margin-top: 2px; white-space: nowrap; }
 @media (min-width: 900px) { tbody th { white-space: nowrap; } }
-thead th.c, tbody td.c { text-align: center; }
+thead th { text-align: center; vertical-align: middle; }
+tbody td.c { text-align: center; }
 td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-thead th.n { text-align: right; }
 tr.sep > * { background: #F6F6F2; color: var(--muted); font-size: 12.5px; font-weight: 600; padding-block: 7px; }
 tr.ref > th, tr.ref > td { color: var(--muted); }
 .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
@@ -151,6 +151,19 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
 .ctot { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 10px; margin-top: 4px; font-size: 14px; max-width: none; }
 .ct tr.tot th, .ct tr.tot td { font-weight: 600; border-bottom: 0; }
 
+@media screen and (min-width: 900px) {
+  .obj { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-template-rows: auto auto auto 1fr auto; }
+  .media { position: static; grid-column: 1; grid-row: 1 / 5; }
+  .body { display: contents; }
+  .ttl, .facts, .verdict { grid-column: 2; margin-inline: 24px; }
+  .ttl { margin-top: 22px; }
+  .facts, .verdict { margin-top: 16px; }
+  .verdict { align-self: start; }
+  .two { grid-column: 1 / -1; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 0; border-top: 1px solid var(--line-2); padding: 18px 0 22px; }
+  .two .blk { padding-inline: 18px 24px; }
+  .two .blk + .blk { padding-inline: 24px; }
+}
+@media print { section[aria-labelledby="h-cmp"] { break-before: page; } }
 @media print {
   @page { size: A4; margin: 11mm 10mm; }
   html, body { background: #fff; }
@@ -260,7 +273,6 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
             <li>На вул. Георги Райчев пропонують в оренду дві квартири з 1 спальнею: <a href="https://www.imot.bg/obiava-2c163125367676122-dava-pod-naem-dvustaen-apartament-grad-sofiya-vitosha">62 м² на першому поверсі з садом</a> і 70 м² на 2-му поверсі (homes.bg, 17.12.2026) — обидві за 650 €.</li>
             <li>60% оголошень про продаж двокімнатних квартир у районі — у будинках, що будуються. Конкуренція під час перепродажу: 72 оголошення про продаж двокімнатних квартир у зданих будинках у межах ±15% від ціни об’єкта — найбільше з трьох.</li>
             <li>Середня ставка оренди в районі за рік знизилась на 7,4% (alo.bg, квартири всіх розмірів).</li>
-            <li>Опубліковано 02.12.2026, ціну не змінювали.</li>
             <li>Найближча станція метро «Витоша» — 2,7 км пішки (~38 хв); центр — ~8 км (12–13 хв автомобілем без заторів), аеропорт (термінал 2) — ~12 км (15–18 хв).</li>
           </ul></div>
         </div>
@@ -284,7 +296,7 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
           <div><b>660–690 €</b><span>прогноз оренди (дані розходяться)</span></div>
           <div><b>1,7–2,4%</b><span>чиста дохідність (з урахуванням меблів)</span></div>
         </div>
-        <p class="verdict">У районі найменша серед трьох частка оголошень у будинках, що будуються. Але адреси немає, меблів на фото не видно, а за ту саму ціну в цьому ж розділі imot.bg продається схожа квартира з кухнею. Рішення — лише після огляду.</p>
+        <p class="verdict">У районі найменша серед трьох частка оголошень у будинках, що будуються.</p>
         <div class="two">
           <div class="blk"><h4>З оголошення</h4><ul>
             <li>У характеристиках вказано «Обзаведен» (мебльований), але на фото кімнати порожні, кухні не видно</li>
@@ -296,10 +308,9 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
           <div class="blk"><h4>Наші дані</h4><ul>
             <li>Прогноз оренди менш надійний, ніж для двох інших: медіана схожих квартир у Стрелбище й Гоце Делчев — 550 € на homes.bg і 780 € на imot.bg. У новобудовах просять 625 € у Стрелбище й 740–820 € у Гоце Делчев (усього п’ять оголошень).</li>
             <li>Середня ставка оренди в районі за рік знизилась на 10,0% (alo.bg, квартири всіх розмірів).</li>
-            <li>Найбільш схожі квартири — в одному будинку, в описі район — Гоце Делчев: <a href="https://www.imot.bg/obiava-1b179750434185197-prodava-dvustaen-apartament-grad-sofiya-strelbishte-ul-boyanski-vodopad">69 м², 6-й поверх</a> з оздобленням і кухнею — 249 900 €; <a href="https://www.imot.bg/obiava-1b179265669799324-prodava-dvustaen-apartament-grad-sofiya-strelbishte-ul-boyanski-vodopad">69 м², 3-й поверх</a> без оздоблення — 220 000 €.</li>
+            <li>Найбільш схожі квартири — в одному будинку, в описі район — Гоце Делчев: <a href="https://www.imot.bg/obiava-1b179750434185197-prodava-dvustaen-apartament-grad-sofiya-strelbishte-ul-boyanski-vodopad">69 м², 6-й поверх</a> з оздобленням і вбудованою кухнею, без інших меблів — 249 900 €; <a href="https://www.imot.bg/obiava-1b179265669799324-prodava-dvustaen-apartament-grad-sofiya-strelbishte-ul-boyanski-vodopad">69 м², 3-й поверх</a> без оздоблення — 220 000 €.</li>
             <li>У сусідньому Гоце Делчев: <a href="https://www.imot.bg/obiava-1b174342867776738-prodava-dvustaen-apartament-grad-sofiya-gotse-delchev-ul-bademova-gora">69 м² з оздобленням, без меблів</a> — 210 000 €; <a href="https://www.imot.bg/obiava-1b177496154927821-prodava-dvustaen-apartament-grad-sofiya-gotse-delchev">71 м² з меблями</a> — 305 000 €.</li>
             <li>40% оголошень про продаж двокімнатних квартир у районі — у будинках, що будуються. Конкуренція під час перепродажу: 24 оголошення про продаж двокімнатних квартир у зданих будинках у межах ±15% від ціни об’єкта.</li>
-            <li>Скільки квартира в продажу, невідомо: оголошення створено в червні 2022 року, а будинок введено в експлуатацію у 2024 році.</li>
           </ul></div>
         </div>
       </div>
@@ -337,8 +348,6 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
             <li>У міру здачі нових будинків продавців у районі може стати більше.</li>
             <li>Прогноз оренди — для новобудов: медіана всіх мебльованих квартир з 1 спальнею в районі нижча, 550–610 €.</li>
             <li>Конкуренція під час перепродажу: 38 оголошень про продаж двокімнатних квартир у зданих будинках у межах ±15% від ціни об’єкта.</li>
-            <li>Опубліковано 11.12.2026, ціну не змінювали.</li>
-            <li>Агентство розмістило цю квартиру тричі — в Овча купел, Овча купел 1 і Овча купел 2, тож мікрорайон теж невідомий. Відстань до метро не рахуємо.</li>
           </ul></div>
         </div>
       </div>
