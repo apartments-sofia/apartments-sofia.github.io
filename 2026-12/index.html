@@ -111,7 +111,7 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
 .minus li::before { content: "–"; color: var(--bad); }
 .ask { background: var(--warn-bg); border-radius: 6px; padding: 12px 14px; display: grid; gap: 6px; }
 .ask h4 { color: var(--warn); }
-.cap { padding: 10px 16px 0; }
+.gal.g2 { grid-template-columns: 1fr 1fr; }
 .links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; }
 .verdict { font-size: 14.5px; border-left: 3px solid var(--accent); padding-left: 12px; }
 
@@ -176,7 +176,6 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
   .facts b { font-size: 11pt; }
   .two { grid-template-columns: 2fr 3fr; gap: 10pt; }
   .verdict { font-size: 9pt; }
-  .cap { font-size: 7.8pt; padding: 6pt 8pt 0; }
   .blk ul { gap: 2pt; }
   .ttl .muted { font-size: 8.5pt; }
   .blk li, .box li { font-size: 7.9pt; line-height: 1.36; }
@@ -217,7 +216,7 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
   <header class="head">
     <p class="eyebrow">Софія · аналітика за оголошеннями · 17.12.2026</p>
     <h1>Три апартаменти в Софії: Витоша, Стрелбище, Овча купел</h1>
-    <p class="lede">За ціною й дохідністю трохи попереду Овча купел: 230 000 € і 2,0–2,8% чистих на рік проти 1,7–2,5% в інших. Діапазони перетинаються, тож різниця невелика. Її ризики — перепродаж (80% оголошень про продаж двокімнатних квартир у районі — у будинках, що будуються) і невідома адреса. Витоша — готова мебльована квартира в закритому комплексі, ціна за м² на ~9% вища за медіану району. Стрелбище оцінювати рано: фото оброблені, адреси немає, дані про оренду розходяться. Квартири ще не оглядали; ціни перевірено 17.12.2026.</p>
+    <p class="lede">За ціною й дохідністю трохи попереду Овча купел: 230 000 € і 2,0–2,8% чистих на рік проти 1,7–2,5% в інших. Діапазони перетинаються, тож різниця невелика. Її ризики — перепродаж (80% оголошень про продаж двокімнатних квартир у районі — у будинках, що будуються) і невідома адреса. Витоша — готова мебльована квартира в закритому комплексі, ціна за м² на ~9% вища за медіану району. Стрелбище оцінювати рано: адреси немає, меблів, указаних в оголошенні, на фото не видно, дані про оренду розходяться. Квартири ще не оглядали; ціни перевірено 17.12.2026.</p>
     <nav class="order" aria-label="Об’єкти">
       <a href="#o1"><span class="rank">1</span><b>Витоша</b><span>67 м² · 260 000 €</span></a>
       <a href="#o2"><span class="rank">2</span><b>Стрелбище</b><span>71 м² · 249 800 € + меблі</span></a>
@@ -270,13 +269,11 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
 
     <article class="obj" id="o2">
       <div class="media">
-        <div class="gal">
-          <img src="img/2-0.jpg" alt="Стрелбище — оброблене фото з оголошення" width="933" height="1400" loading="lazy">
-          <img src="img/2-1.jpg" alt="" width="600" height="900" loading="lazy">
+        <div class="gal g2">
+          <img src="img/2-0.jpg" alt="Стрелбище — фото з оголошення" width="933" height="1400" loading="lazy">
           <img src="img/2-2.jpg" alt="" width="600" height="900" loading="lazy">
           <img src="img/2-3.jpg" alt="" width="657" height="657" loading="lazy">
         </div>
-        <p class="muted cap">Для порівняння: велике фото — з цього оголошення, перше мале — той самий кадр з іншого оголошення цього агентства, з іншою підлогою й шторами.</p>
         <div class="links"><a href="https://www.imot.bg/obiava-1b165460538299520-prodava-dvustaen-apartament-grad-sofiya-strelbishte">Оголошення</a></div>
       </div>
       <div class="body">
@@ -287,7 +284,7 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
           <div><b>660–690 €</b><span>прогноз оренди (дані розходяться)</span></div>
           <div><b>1,7–2,4%</b><span>чиста дохідність (з урахуванням меблів)</span></div>
         </div>
-        <p class="verdict">У районі найменша серед трьох частка оголошень у будинках, що будуються. Але фото не показують реального стану квартири, адреси немає, а за ту саму ціну в цьому ж розділі imot.bg продається схожа квартира з кухнею. Рішення — лише після огляду.</p>
+        <p class="verdict">У районі найменша серед трьох частка оголошень у будинках, що будуються. Але адреси немає, меблів на фото не видно, а за ту саму ціну в цьому ж розділі imot.bg продається схожа квартира з кухнею. Рішення — лише після огляду.</p>
         <div class="two">
           <div class="blk"><h4>З оголошення</h4><ul>
             <li>У характеристиках вказано «Обзаведен» (мебльований), але на фото кімнати порожні, кухні не видно</li>
@@ -297,7 +294,6 @@ tr.ref > th, tr.ref > td { color: var(--muted); }
             <li>Позначка «се предлага само на частни лица» — пропонується лише приватним особам</li>
           </ul></div>
           <div class="blk"><h4>Наші дані</h4><ul>
-            <li>Той самий кадр кімнати з іншою підлогою й шторами стоїть в <a href="https://www.imot.bg/obiava-1b143383983077157-prodava-dvustaen-apartament-grad-sofiya-strelbishte">іншому оголошенні цього агентства</a> (71 м², 5-й поверх із 7, 259 700 €): фото оброблені.</li>
             <li>Прогноз оренди менш надійний, ніж для двох інших: медіана схожих квартир у Стрелбище й Гоце Делчев — 550 € на homes.bg і 780 € на imot.bg. У новобудовах просять 625 € у Стрелбище й 740–820 € у Гоце Делчев (усього п’ять оголошень).</li>
             <li>Середня ставка оренди в районі за рік знизилась на 10,0% (alo.bg, квартири всіх розмірів).</li>
             <li>Найбільш схожі квартири — в одному будинку, в описі район — Гоце Делчев: <a href="https://www.imot.bg/obiava-1b179750434185197-prodava-dvustaen-apartament-grad-sofiya-strelbishte-ul-boyanski-vodopad">69 м², 6-й поверх</a> з оздобленням і кухнею — 249 900 €; <a href="https://www.imot.bg/obiava-1b179265669799324-prodava-dvustaen-apartament-grad-sofiya-strelbishte-ul-boyanski-vodopad">69 м², 3-й поверх</a> без оздоблення — 220 000 €.</li>
